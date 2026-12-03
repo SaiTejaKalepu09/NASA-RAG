@@ -1,0 +1,72 @@
+[
+  {
+    "question_id": "q01",
+    "question": "What are the main challenges and crew health risks of human exploration on Mars?",
+    "expected_doc_ids": ["20100028285", "20170002741", "19990025822"],
+    "expected_keywords": ["radiation", "food", "gravity", "communication"],
+    "answerable": true
+  },
+  {
+    "question_id": "q02",
+    "question": "What drilling depth categories were discussed at the Science Objectives for Human Exploration of Mars Workshop?",
+    "expected_doc_ids": ["20230001230"],
+    "expected_keywords": ["drilling", "30 m", "shallow", "deep"],
+    "answerable": true
+  },
+  {
+    "question_id": "q03",
+    "question": "How much solar power is available at Mars compared to Earth according to the AM IV workshop report?",
+    "expected_doc_ids": ["20170002741"],
+    "expected_keywords": ["43%", "solar", "1.5 AU"],
+    "answerable": true
+  },
+  {
+    "question_id": "q04",
+    "question": "What is the shelf life requirement for pre-positioned food on human Mars missions?",
+    "expected_doc_ids": ["20170002741"],
+    "expected_keywords": ["5 years", "food", "shelf"],
+    "answerable": true
+  },
+  {
+    "question_id": "q05",
+    "question": "What does Mars Design Reference Architecture 5.0 (DRA 5.0) cover?",
+    "expected_doc_ids": ["20100028285"],
+    "expected_keywords": ["DRA 5.0", "Design Reference Architecture", "Mars"],
+    "answerable": true
+  },
+  {
+    "question_id": "q06",
+    "question": "How do Artemis lunar missions relate to preparing for human exploration of Mars?",
+    "expected_doc_ids": ["20230001230"],
+    "expected_keywords": ["Artemis", "Moon", "Mars"],
+    "answerable": true
+  },
+  {
+    "question_id": "q07",
+    "question": "What role does in-situ resource utilization (ISRU) play in affordable Mars exploration?",
+    "expected_doc_ids": ["20140017320", "20100028285", "20170002741"],
+    "expected_keywords": ["ISRU", "propellant", "resource"],
+    "answerable": true
+  },
+  {
+    "question_id": "q08",
+    "question": "What planetary science objectives were prioritized for a 300-sol human Mars mission?",
+    "expected_doc_ids": ["20230001230"],
+    "expected_keywords": ["300-sol", "science", "objectives"],
+    "answerable": true
+  },
+  {
+    "question_id": "q09",
+    "question": "What entry, descent, and landing (EDL) technologies are needed for high-mass Mars payloads?",
+    "expected_doc_ids": ["20100028285", "20260001086", "20140017320"],
+    "expected_keywords": ["EDL", "descent", "landing", "mass"],
+    "answerable": true
+  },
+  {
+    "question_id": "q10",
+    "question": "What was the exact launch price of SpaceX Falcon 9 in 2024?",
+    "expected_doc_ids": [],
+    "expected_keywords": [],
+    "answerable": false
+  }
+]
