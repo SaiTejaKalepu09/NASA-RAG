@@ -1,5 +1,7 @@
 --extra-index-url https://download.pytorch.org/whl/cpu
 torch
+gradio>=5.0.0
+spaces
 
 # HTTP & Data Validation
 httpx>=0.27.0
