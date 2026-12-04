@@ -1,0 +1,72 @@
+{
+  "document_id": "20180007474",
+  "title": "Emerging Technologies for Human Mars Exploration",
+  "authors": [
+    "Rucker, Michelle "
+  ],
+  "abstract": "Human Mars explorers will have different needs than robotic explorers. Human Mars exploration can leverage many emerging technologies, and there are opportunities to test these technologies on the International Space Station or in Cislunar space.",
+  "published_date": "2018-03-01T00:00:00.0000000+00:00",
+  "source_url": "https://ntrs.nasa.gov/citations/20180007474",
+  "total_pages": 11,
+  "extracted_pages": 11,
+  "total_clean_chars": 8882,
+  "avg_chars_per_page": 807.45,
+  "is_low_text_warning": false,
+  "pages": [
+    {
+      "page_number": 1,
+      "raw_char_count": 368,
+      "clean_text": "Emerging Technologies                             1\n     for Human Mars Exploration\n\n                                    Michelle Rucker\n                      Mars Study Capability Team\n                   NASA Johnson Space Center\n\nIEEE Aerospace Conference 2018                                                                                        March, 2018"
+    },
+    {
+      "page_number": 2,
+      "raw_char_count": 544,
+      "clean_text": "Human Explorers on Mars                                   2\n   have different needs than rovers\n\n                    Support           Care                                        Return  Power     Life         Health         Shelter   Communication  Earth\n\n                                                         courtesy          Caltech                                    Image         NASA/JPL--CaltechIEEE Aerospace Conference 2018                                                                                       March, 2018"
+    },
+    {
+      "page_number": 3,
+      "raw_char_count": 1110,
+      "clean_text": "Humans                                  3\n   need a lot more power!\n\n            can hibernate...humans cannot    Rovers Mars rovers need less than 25 Watts (W)\n   keep-alive power\n    • Less than 650 W at peak loads\n Human explorers may need as much as 40\n   kiloWatts (kW) for 300+ day surface missions\n    • As much as 25 kW keep-alive power\n    • Apollo missions were ~4 kW for 3 days\n\n                             Kilopower Fission Power                                                                                                                                        Kilopower                              High density energy storage                                                                    High                               Robotic power connections                                                                                                             Robotic\n\nIEEE Aerospace Conference 2018                                                                                           2018                                                                                    March,"
+    },
+    {
+      "page_number": 4,
+      "raw_char_count": 601,
+      "clean_text": "4   Humans\n    need Life Support Systems!\n\n        don’t need food, oxygen, water, bathrooms, or spacesuitsRovers\n         loop life support systemsClosed Closed--loop  Advanced water/air monitoringAdvanced  Advanced waste managementAdvanced  Extended        life food systemsExtended             shelf--life  New planetary spacesuitsNew\n\n IEEE Aerospace Conference 2018                                                                                            2018                                                                                      March,"
+    },
+    {
+      "page_number": 5,
+      "raw_char_count": 482,
+      "clean_text": "Humans                                   5\n    need Health Care!\n\n                      don’t get sick            Rovers   Space radiation protectionSpace  Reduced gravity countermeasuresReduced  Autonomous medicine +     physician trainingAutonomous                           non--physician   In situ sample analysis, health monitoringIn\n\n  IEEE Aerospace Conference 2018                                                                                        March, 2018"
+    },
+    {
+      "page_number": 6,
+      "raw_char_count": 433,
+      "clean_text": "6  Humans\n   need to come inside!\n\n                don’t mind living outside      Rovers\n    Reduced pressure\n     Temperature extremes\n     Months-long dust storms\n     Radiation\n        duration habitats Long Long--duration   Pressurized Rovers Pressurized\n\nIEEE Aerospace Conference 2018                                                                                        March, 2018"
+    },
+    {
+      "page_number": 7,
+      "raw_char_count": 1866,
+      "clean_text": "7  Humans\n   need to connect with loved ones!\n\n                 doesn’t bother a rover\n                                                                                                MARS      Isolation\nUp to 44 minutes delay between asking           MARS           EARTH                                                                                                                                                       -  a question and getting an answer!                                   Min. Earth-distance:                                                                        Mars11 minuteMars ground station will only be able to                               6--11     trip                                                                                                            -                                                                                        round--trip                                                Max. distance:Earth-  talk to Earth ~12 hours per Martian day                                                                                   communication                                                 Mars44 minute                                                                                          SUN                                                        40--44    tripCuriosity’s data rate direct-to-Earth is       round--trip  ~500 to 32,000 bits per second (bps)         communication\nHuman missions will need >300                                         EARTH\n  megabits per second (Mbps)\n\n        rate communications to supportHigh High--rate     landing, high definition video, etc. precision  More autonomy to mitigate delay problemMore\n  IEEE Aerospace Conference 2018                                                                                       March, 2018"
+    },
+    {
+      "page_number": 8,
+      "raw_char_count": 1435,
+      "clean_text": "8   Humans\n    want to return home!\n\n               are resigned to a    way trip      Rovers                    one--way  Humans need a soft landing on Mars\n  Curiosity (~1 metric ton) is the largest payload ever\n    landed\n  Crewed Mars lander payloads ~20 to 40 metric tons!\n\n                        Ratio (L/D) Lifting                                    BodyRigid RigidHypersonicMid Lift-Inflatable-toto--DragDrag--RatioAerodynamic                                    DeceleratorHypersonic Liquid Oxygen/Methane propulsion + cryogenic propellant(HIAD)   managementLiquid\n                       Humans need a boost off of Mars\n                                Requires 7+ kg of propellant for every 1\n                                     kg of Mars ascent payload\n\n                                                            return                                           In In Situ Resourcefrom MartianUtilizationresources–return                             propellantCommon ascent/descent propulsion                                                                                                     Common Orion for Earth   entry\n     IEEE Aerospace Conference 2018                                                                                      March, 2018                                                                                      Orion                       re--entry"
+    },
+    {
+      "page_number": 9,
+      "raw_char_count": 1101,
+      "clean_text": "9   Humans Have Different Needs...\n    and Different Capabilities\n\n                                        ,  I'm     a robot\n        I'm            actually guy,a very                         strong supporter of human“I'm  but              I believe that the most successful   spaceflight. is going to be carried out by humans,  explorationby           .  not    robots.\n        Spirit and Opportunity haveWhat in   1/2 years on Mars, youdonecould have5--1/2  done in a good  and.\n           have a way to deal with surprises, toI                           week.  Humans   to change their plans on the spot. All  improvise,got to do is look at the latest Hubble  you've  to see       ”  mission          that..”                       . Steve Squyres                scientist for the Mars Exploration--DrDr.    Rover Project      lead                             at Cornell University\n http://www.space.com/6972-steve-squyres-robot-guy-humans-mars.htmlprofessor\n “Steve Squyres: Robot Guy Says Humans Should Go To Mars,” by Andrea Thompson, July 15, 2009, Space.com"
+    },
+    {
+      "page_number": 10,
+      "raw_char_count": 700,
+      "clean_text": "Key Take-Aways                                   10\n   Emerging Technologies for Mars\n\n                     Support           Care                                        Return   Power     Life         Health         Shelter   Communication  Earth\n  Human Mars explorers will haveHuman         needs than robotic explorers different  Human Mars exploration can leverageHuman      emerging technologies\n      Opportunities to test these technologies on the many                    Opportunities             Space Station or in cis Lunar space     International\n\n  IEEE Aerospace Conference 2018                                                                                       March, 2018"
+    },
+    {
+      "page_number": 11,
+      "raw_char_count": 507,
+      "clean_text": "NASA Johnson Space Center\n                                                          XM/Michelle Rucker\n                                                         Mars Study Capability Team\n                                                            Michelle.a.rucker@nasa.gov\n\n                                11 Questions?\n\nIEEE Aerospace Conference 2018                                                                                          March, 2018"
+    }
+  ]
+}

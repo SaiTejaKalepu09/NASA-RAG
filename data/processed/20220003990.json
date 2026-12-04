@@ -1,0 +1,67 @@
+{
+  "document_id": "20220003990",
+  "title": "Role of Low Cost Missions in Preparing for Human Mars Exploration",
+  "authors": [
+    "Michelle Rucker"
+  ],
+  "abstract": "Developing an enterprise-level architecture encompassing future human-robotic science and exploration at the Moon and Mars requires a visionary approach to ensure NASA is responsive to national priorities and global science and technology advancement objectives. While the initial capabilities needed to return humans to the Moon may be well understood, NASA is still formulating a long-term infrastructure at the Moon and working to narrow the trade space for the first human missions to Mars. This talk will focus on the formulation and current status of engineering and design applications for a long-term and robust exploration architecture.",
+  "published_date": null,
+  "source_url": "https://ntrs.nasa.gov/citations/20220003990",
+  "total_pages": 10,
+  "extracted_pages": 10,
+  "total_clean_chars": 7940,
+  "avg_chars_per_page": 794.0,
+  "is_low_text_warning": false,
+  "pages": [
+    {
+      "page_number": 1,
+      "raw_char_count": 304,
+      "clean_text": "ROLE OF LOW-COST MISSIONS\nin preparing for human Mars Exploration\n\nMICHELLE RUCKER, NASA JSC\nMarch 29, 2022\n\nIntended Audience: Low-Cost Science Mission Concepts for Mars Exploration Workshop\nPresentation Objectives: ideas for how low-cost science missions can enable eventual human Mars exploration"
+    },
+    {
+      "page_number": 2,
+      "raw_char_count": 1051,
+      "clean_text": "MEPAG SCIENCE GOALS TO ENABLE\n                              HUMAN MARS EXPLORATIONMARS EXPLORATION OPERATIONS\nThe first human mission to Mars will mark a transformative moment for human civilization.                                                 A. Inform Entry, Descent, and Landing (EDL)\n                                                        risks for human-scale landers\n                                                 B. Inform Extravehicular Activity (EVA) risks\n                                                 C. Inform In Situ Resource Utilization (ISRU)\n                                                     opportunities\n                                                 D. Inform planetary protection risks/ops\n                                                    E. Inform Phobos/Deimos exploration risks\n                                            and opportunities\n\n Refer to Mars Exploration Program Analysis Group (MEPAG) goals: https://mepag.jpl.nasa.gov/reports/MEPAGGoals_2020_MainText_Final.pdf"
+    },
+    {
+      "page_number": 3,
+      "raw_char_count": 2573,
+      "clean_text": "MARS EXPLORATION PROGRAM ANALYSIS GROUP (MEPAG)\nGOAL IV OBJECTIVES: PREPARE FOR HUMAN EXPLORATION\n\n                        A1. Aspects of the atmospheric state that affect orbital capture/EDL for human scale missions   Inform EDL\nA                      A2. Characterize orbital debris environment around Mars\n   Risks                        A3. Assess landing-site characteristics and environment related to human-scale landers.\n                        B1. Assess risks to crew health/performance from (1) ionizing radiation, (2) possible toxicity of martian dust\n   Inform EVA        B2. Characterize surface particulates that could affect performance/life of hardware\nB\n   Risks              B3. Assess climatological risk of dust storms in the human exploration zone\n                        B4. Assess landing-site characteristics/environment related to safe operations and trafficability\n   Inform ISRU       C1. Understand resilience of atmospheric In Situ Resource Utilization systems to martian environment\nC\n   Opportunities     C2. Characterize potentially extractable water resources to support ISRU for long-term human needs\n                        D1. Determine martian environmental niches that meet definition of “Special Region” at exploration zone\n                        D2. Determine if martian environments to be contacted by humans are free of biohazards\n   Inform Planetary  D3. Determine if martian materials or humans exposed to environment can be certified free of biohazards that\nD\n   Protection Risks   might have adverse effects on the terrestrial environment and species if returned to Earth\n                        D4. Determine the astrobiological baseline of the human landing site prior to human arrival\n                        D5. Determine survivability of terrestrial organisms exposed to Mars (characterize forward contamination risk)\n                        E1. Understand the geological, compositional, and geophysical properties of Phobos or Deimos sufficient to   Inform Phobos &\n                             establish specific scientific objectives, operations planning, and any potentially available resources.   Deimos Explora-\nE\n   tion Risks and\n                        E2. Understand conditions at the surface/low orbital environment so as to design an operations plan\n   opportunities\n\n The following are examples of relatively low-cost partnership ideas that could help us whittle away at Goal IV                                                                                                                                3"
+    },
+    {
+      "page_number": 4,
+      "raw_char_count": 675,
+      "clean_text": "A1, A3  B3, B4\n\n NEXT-GENERATION\n\n   INGENUITY\n\nWHAT: Remote-controlled aerial scout\n • Bonus features: bigger payload capacity/longer time\n    of flight\nWHY: assess ability to support various\ncontingencies or crew risk mitigations\n • Deploy communications relay to a terrain high-point\n • Local weather assessment: real-time dust or wind\n   conditions aloft to support critical crew ascent or\n   landing decisions\n • Emergency aerial illumination\n • Rapid point-to-point small object delivery\n • Science bonus: local, high resolution contextual data\n   could support surface operations                                                                                      4"
+    },
+    {
+      "page_number": 5,
+      "raw_char_count": 622,
+      "clean_text": "A1, A3  B2, B3, B4\nWEATHER\n\n STATIONS\n\nWHAT: More Weather Stations in More\nLocations\n⎻Bonus feature: if combined with Ingenuity, could\n   deliver a weather station to a high terrain point\n⎻Bonus feature: include radiation monitoring\nWHY: we’ll need to understand weather all the\nway to the ground (and how to forecast it) for\nEntry, Descent, Landing, and Ascent planning\n  ⎻Science Bonus: a network of monitoring stations\n     could foster better understanding of Mars' climate                                                         5"
+    },
+    {
+      "page_number": 6,
+      "raw_char_count": 939,
+      "clean_text": "B2, B3\n SOLAR POWER     WHAT: Solar Power Test Rig\n                                               • Bonus feature: multiple test rigs, with different\n                                     types of arrays or different types of dust\n DEMONSTRATOR       removal schemes, some potentially derived\n                                   from Artemis lunar applications\n\nWHY: we’ve got data on fixed\nsolar panels on rovers, but\nother configurations, dust\nmitigation materials or\nmechanisms could improve\nreliability\n•  Science Bonus: power available\n   from each rig can be used to\n  power science experiments\n\n                                                         IMAGE CREDIT: https://mars.nasa.gov/insight/weather/"
+    },
+    {
+      "page_number": 7,
+      "raw_char_count": 679,
+      "clean_text": "LONG DURATION\n\n  WITNESS PLATES\n\nWHAT: Mars-equivalent of the\nLong Duration Exposure Facility\n(LDEF), in orbit and/or on surface\n • Witness plates with various spacecraft\n   and space suit materials exposed to\n   the surface environment\n • Note: best if combined with in situ\n   robotic materials assessment capability\nWHY: if we pre-deploy equipment\nbefore crew arrives, we need to be\nsure the environment won’t\n                                                                 A2  B1, B2 D3  E2degrade materials\n • Science Bonus: micrometeoroid data,\n   possibly planetary-protection tie-in’s                                                                                   7"
+    },
+    {
+      "page_number": 8,
+      "raw_char_count": 469,
+      "clean_text": "A3  B3, B4\n\n RETRO\n                                                                  MARS PERSEVERANCE\n                                                                       RETROREFLECTORS REFLECTORS\n\nWHAT: more retroreflectors in more places\nWHY: support future\n laser-based\n instrumentation,\n navigation/landing aids\n  •Science Bonus: laser-\n  based science instruments                                                                                          8"
+    },
+    {
+      "page_number": 9,
+      "raw_char_count": 849,
+      "clean_text": "A1, A3  B2, B3, B4\n AROUND-THE-CLOCK\n\n LIVE STREAM\nWHAT: stationary camera streaming\ncontinuous, high-resolution video\n • Bonus feature: night-vision, multiple cameras,\n    pan/tilt\n • Note: only possible with supporting communications\n   infrastructure\nWHY: to help us train the first human\nvisitors to Mars\n • Enables integrated comm system reliability\n   assessments\n •  Live-stream from Mars can serve as a “virtual\n   window” for a Mars analog mission on Earth\n       • Adds realism, lets us analog how the view will change with\n       season, sunlight, dust storms, or time of day\n • Science Bonus: we may capture environmental\n   phenomena we’ve never seen before, because we                                                          9\n    just weren’t looking"
+    },
+    {
+      "page_number": 10,
+      "raw_char_count": 368,
+      "clean_text": "There are a number of relatively simple potential add-on’s to Mars\n      science missions that would enable future human exploration\n         Questions?\n\nMichelle Rucker\nESDMD Mars Architecture Team Lead\nNASA Johnson Space Center"
+    }
+  ]
+}

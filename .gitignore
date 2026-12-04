@@ -3,9 +3,5 @@ __pycache__/
 *.py[cod]
 .env
 data/raw/*
-data/processed/*
-data/metadata/*
-!data/**/.gitkeep
-storage/qdrant/*
-!storage/qdrant/.gitkeep
+!data/raw/.gitkeep
 .pytest_cache/
